@@ -372,53 +372,6 @@
         }
       ]
     },
-    "Exoliner": {
-      "logo": "https://bloxproducts.com/assets/images/exoliner.png",
-      "items": [
-        {
-          "name": "Standard",
-          "purchase": "https://stealthpay.io/cat/exoliner-standard",
-          "price": 9.99,
-          "lifetime": true,
-          "device": "https://bloxproducts.com/assets/images/alldevices.png",
-          "features": [
-            "*Cheap",
-            "Budget-friendly SS",
-            "Lifetime License",
-            "Free support",
-            "Undetectable"
-          ]
-        },
-        {
-          "name": "Premium",
-          "purchase": "https://stealthpay.io/cat/exoliner-premium",
-          "price": 39.99,
-          "lifetime": true,
-          "device": "https://bloxproducts.com/assets/images/alldevices.png",
-          "features": [
-            "*Overpowered",
-            "Best value Serverside",
-            "Lifetime License",
-            "Free support",
-            "Undetectable"
-          ]
-        },
-        {
-          "name": "Ultimate",
-          "purchase": "https://stealthpay.io/cat/exoliner-ultimate",
-          "price": 99.99,
-          "lifetime": true,
-          "device": "https://bloxproducts.com/assets/images/alldevices.png",
-          "features": [
-            "*ZERO RESTRICTIONS",
-            "Top-tier Serverside",
-            "Lifetime License",
-            "Free support",
-            "Undetectable"
-          ]
-        }
-      ]
-    },
     "MacSploit": {
       "logo": "https://bloxproducts.com/assets/images/macsploit.png",
       "items": [
