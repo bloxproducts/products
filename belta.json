@@ -140,41 +140,6 @@
         }
       ]
     },
-    "Exoliner": {
-      "logo": "https://bloxproducts.com/assets/images/exoliner.png",
-      "items": [
-        {
-          "name": "Low risk",
-          "purchase": "https://stealthpay.io/cat/exoliner-mystery-box-low-risk",
-          "price": 23.74,
-          "lifetime": false,
-          "subscriptionPeriod": "Per Box",
-          "device": "https://bloxproducts.com/assets/images/alldevices.png",
-          "features": [
-            "*Low risk",
-            "Budget-friendly SS",
-            "MYSTERY BOX",
-            "Free support",
-            "Undetectable"
-          ]
-        },
-        {
-          "name": "High risk",
-          "purchase": "https://stealthpay.io/cat/exoliner-mystery-box-high-risk",
-          "price": 12.34,
-          "lifetime": false,
-          "subscriptionPeriod": "Per Box",
-          "device": "https://bloxproducts.com/assets/images/alldevices.png",
-          "features": [
-            "*High risk",
-            "Best value Serverside",
-            "MYSTERY BOX",
-            "Free support",
-            "Undetectable"
-          ]
-        }
-      ]
-    },
     "Synapse Z": {
       "logo": "https://bloxproducts.com/assets/images/synz.png",
       "items": [
