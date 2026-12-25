@@ -161,31 +161,15 @@
       "logo": "https://bloxproducts.com/assets/images/wave.png",
       "items": [
         {
-          "name": "Wave 7 Days",
-          "purchase": "https://stealthpay.io/cat/wave-week-key",
-          "price": 4.99,
-          "lifetime": false,
-          "subscriptionPeriod": "7 Days",
+          "name": "Lifetime",
+          "purchase": "https://stealthpay.io/cat/wave-lifetime",
+          "price": 24.94,
+          "lifetime": true,
           "device": "https://bloxproducts.com/assets/images/windows.png",
           "features": [
-            "*Cheapest",
+            "*FAST UPDATES",
             "Wave for Windows",
-            "7-Day license",
-            "Free support",
-            "Longest running"
-          ]
-        },
-        {
-          "name": "Wave 30 Days",
-          "purchase": "https://stealthpay.io/cat/wave-month-key",
-          "price": 16.99,
-          "lifetime": false,
-          "subscriptionPeriod": "30 Days",
-          "device": "https://bloxproducts.com/assets/images/windows.png",
-          "features": [
-            "*Most popular",
-            "Wave for Windows",
-            "30-Day license",
+            "LIFETIME license",
             "Free support",
             "Longest running"
           ]
