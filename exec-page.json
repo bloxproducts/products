@@ -25,7 +25,7 @@
         {
           "name": "Volt 7 Days",
           "purchase": "https://stealthpay.io/cat/volt-week-key",
-          "price": 5.99,
+          "price": 4.77,
           "lifetime": false,
           "subscriptionPeriod": "7 Days",
           "device": "https://bloxproducts.com/assets/images/windows.png",
@@ -40,7 +40,7 @@
         {
           "name": "Volt 30 Days",
           "purchase": "https://stealthpay.io/cat/volt-month-key",
-          "price": 19.99,
+          "price": 15.97,
           "lifetime": false,
           "subscriptionPeriod": "30 Days",
           "device": "https://bloxproducts.com/assets/images/windows.png",
@@ -55,7 +55,7 @@
         {
           "name": "Volt 90 Days",
           "purchase": "https://stealthpay.io/cat/volt-quarterly-key",
-          "price": 49.99,
+          "price": 43.97,
           "lifetime": false,
           "subscriptionPeriod": "90 Days",
           "device": "https://bloxproducts.com/assets/images/windows.png",
