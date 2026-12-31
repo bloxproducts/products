@@ -1,40 +1,5 @@
 {
   "groups": {
-    "Wave": {
-      "logo": "https://bloxproducts.com/assets/images/wave.png",
-      "items": [
-        {
-          "name": "Low risk",
-          "purchase": "https://stealthpay.io/cat/wave-mystery-box-low-risk",
-          "price": 11.85,
-          "lifetime": false,
-          "subscriptionPeriod": "Per Box",
-          "device": "https://bloxproducts.com/assets/images/windows.png",
-          "features": [
-            "*Low risk",
-            "Wave for Windows",
-            "MYSTERY BOX",
-            "Free support",
-            "Longest running"
-          ]
-        },
-        {
-          "name": "High risk",
-          "purchase": "https://stealthpay.io/cat/wave-mystery-box-high-risk",
-          "price": 6.89,
-          "lifetime": false,
-          "subscriptionPeriod": "Per Box",
-          "device": "https://bloxproducts.com/assets/images/windows.png",
-          "features": [
-            "*High risk",
-            "Wave for Windows",
-            "MYSTERY BOX",
-            "Free support",
-            "Longest running"
-          ]
-        }
-      ]
-    },
     "Volt": {
       "logo": "https://bloxproducts.com/assets/images/volt.png",
       "items": [
