@@ -69,6 +69,25 @@
         }
       ]
     },
+    "Wave": {
+      "logo": "https://bloxproducts.com/assets/images/wave.png",
+      "items": [
+        {
+          "name": "Lifetime",
+          "purchase": "https://stealthpay.io/cat/wave-lifetime",
+          "price": 24.94,
+          "lifetime": true,
+          "device": "https://bloxproducts.com/assets/images/windows.png",
+          "features": [
+            "*FAST UPDATES",
+            "Wave for Windows",
+            "LIFETIME license",
+            "Free support",
+            "Longest running"
+          ]
+        }
+      ]
+    },
     "Lucid": {
       "logo": "https://bloxproducts.com/assets/images/LucidLogo.png",
       "items": [
@@ -153,25 +172,6 @@
             "Multi-Instance Support",
             "Full Luau Execution",
             "Built-in Script Hub"
-          ]
-        }
-      ]
-    },
-    "Wave": {
-      "logo": "https://bloxproducts.com/assets/images/wave.png",
-      "items": [
-        {
-          "name": "Lifetime",
-          "purchase": "https://stealthpay.io/cat/wave-lifetime",
-          "price": 24.94,
-          "lifetime": true,
-          "device": "https://bloxproducts.com/assets/images/windows.png",
-          "features": [
-            "*FAST UPDATES",
-            "Wave for Windows",
-            "LIFETIME license",
-            "Free support",
-            "Longest running"
           ]
         }
       ]
